@@ -1,0 +1,9 @@
+class Solution:
+    def topKFrequent(self, nums: List[int], k: int) -> List[int]:
+        l=[]
+        i=0
+        for i in range(len(nums)):
+            if nums[i] not in l and nums[i]==nums[i+k-1]:
+                l.append(nums[i])
+                i+=1
+        return l
